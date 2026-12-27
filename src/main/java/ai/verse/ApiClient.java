@@ -28,7 +28,7 @@ public class ApiClient {
         // 2. jsonNode which means an object
         //3 ArrayNode which is an array
 
-        String url = "http://api.weatherapi.com/v1/current.json?key=405f63f293a140f69cf65216243105&q=Mumbai&aqi=yes";
+        String url = "http://api.weatherapi.com/v1/current.json?key=*****&q=Mumbai&aqi=yes";
         RestTemplate restTemplate = new RestTemplate();
         String result = restTemplate.getForObject(url, String.class);
         System.out.println(result);
@@ -69,7 +69,7 @@ public class ApiClient {
     private void callFacebookAPI() {
 
         try {
-            String accessToken = "EAA4uBIZCLHrEBO5GR1J320nZAi35erJndJdBz6TXx3joyjGipaszk1ZCBNZCIrAGTZBwJ8zmUZCoFdVeBEOlPD0br4AnZAz9TT8wpc3i21Y3ZBhNlORcVMVwdeKTRWUrRqRjZAaZBifkCtCZB7xOsMXmSIkC9ayQ3X3lWrZByDSq3H5B2J5ObVNTOzRAKKHVWjw7FwkEUrxCGPIP";
+            String accessToken = "******";
             String uri = "https://graph.facebook.com/v19.0/me/posts?fields=comments&access_token=" + accessToken;
 
             RestTemplate restTemplate = new RestTemplate();  // this class is used to call external API  in Java
